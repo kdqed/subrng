@@ -18,15 +18,15 @@ The core idea is to use the `site:` filter in a search, to include a wildcard su
 
 _Hey Google, what pages do you have from \<something\>.netflix.com?_
 
-_Google shows me pages from 10 pages from 4 different subdomains_
+_Google shows me 10 pages from 4 different subdomains_
 
 _Alright, what pages do you have from \<something\>.netflix.com that are not from these 4 subdomains?_
 
-_Google shows me pages from 10 pages from 4 more different subdomains_
+_Google shows me 10 pages from 4 more different subdomains_
 
 _Alright, what pages do you have from \<something\>.netflix.com that are not from these 8 subdomains?_
 
-_Google shows me pages from 7 pages from 3 more different subdomains_
+_Google shows me 7 pages from 3 more different subdomains_
 
 _Alright, what pages do you have from \<something\>.netflix.com that are not from these 11 subdomains?_
 
